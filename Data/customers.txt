@@ -1,0 +1,4 @@
+1|Jahnavi|5000
+2|Bhargavi|3000
+3|Vasundara|1500
+4|Deepthi|1000

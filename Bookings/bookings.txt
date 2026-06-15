@@ -1,0 +1,10 @@
+Customer : Bhargavi
+Movie : OG
+Theater : PVR
+Show : 6:00 PM
+Tickets : 2
+Amount : 400
+Remaining Balance : 2600
+Date : 2026-06-15
+--------------------------------
+
